@@ -1,0 +1,7 @@
+# Python sanal ortamı klasörünü hariç tut
+myenv/
+venv/
+
+# PyTorch, TensorFlow vb. gibi büyük kütüphane dosyalarını içeren klasörler (genellikle sanal ortamda bulunurlar)
+__pycache__/
+*.pyc
